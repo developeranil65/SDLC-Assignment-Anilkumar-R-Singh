@@ -1,0 +1,9 @@
+Task ID,User Story,Priority,Estimated Hours,Status,Assigned To
+SB01,"As a student, I want to register with my university email and set a password so that I can create my account on the app",High,5,To Do,Developer 1
+SB02,"As a student, I want to log in and log out securely so that my attendance data remains private",High,4,To Do,Developer 1
+SB03,"As a teacher, I want to create a class session with a room number so that the system knows where to draw the geo-fence",High,5,To Do,Developer 2
+SB04,"As a system, I want to build a 10-meter geo-fence around each classroom GPS coordinates so that only physically present students are detected",High,8,To Do,Developer 3
+SB05,"As a system, I want to automatically record attendance when a logged-in student device enters the geo-fence during a scheduled class so that no manual check-in is needed",High,7,To Do,Developer 3
+SB06,"As a student, I want to view my attendance percentage and history on a personal dashboard so that I can track my own regularity",Medium,4,To Do,Developer 2
+SB07,"As a teacher, I want to see a live list of students who have been marked present for the current session so that I can monitor class strength in real time",High,5,To Do,Developer 2
+SB08,"As a student, I want to receive an in-app notification the moment my attendance is recorded so that I have instant proof of presence",Medium,3,To Do,Developer 1

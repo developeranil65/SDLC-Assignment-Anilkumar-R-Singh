@@ -1,0 +1,10 @@
+Task ID,User Story,Priority,Estimated Hours,Status,Assigned To
+SB09,"As a system, I want to prompt the student for Face ID verification after the geo-fence is triggered so that proxy attendance is prevented.",High,8,To Do,Developer 3
+SB10,"As a system, I want to compare the captured face against the student registered photo so that only the actual student can confirm attendance.",High,7,To Do,Developer 3
+SB11,"As a system, I want to reject attendance and alert the teacher if the face verification fails so that proxy attempts are flagged immediately.",High,5,To Do,Developer 2
+SB12,"As a student, I want to register my face during onboarding so that the app can verify my identity later.",High,4,To Do,Developer 1
+SB13,"As a teacher, I want to see attendance trends and export reports as CSV so that I can share records with the administration.",Medium,5,To Do,Developer 2
+SB14,"As an admin, I want a dashboard showing anomaly flags like repeated Face ID failures so that I can investigate suspicious activity.",Medium,4,To Do,Developer 2
+SB15,"As an admin, I want to manually override or correct attendance records so that technical glitches don't affect student records.",Medium,3,To Do,Developer 1
+SB16,"As a student, I want the app to show a clear error message when Face ID fails so that I know to try again or contact support.",Low,2,To Do,Developer 1
+SB17,"As a teacher, I want the attendance dashboard to load faster and show cleaner UI based on Sprint 1 feedback so that the experience feels polished.",Medium,4,To Do,Developer 2
